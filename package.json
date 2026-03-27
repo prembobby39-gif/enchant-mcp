@@ -1,0 +1,29 @@
+{
+  "name": "enchant-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that transforms flat UIs into premium, animated interfaces",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "enchant-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "puppeteer-core": "^24.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
