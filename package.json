@@ -1,7 +1,8 @@
 {
   "name": "enchant-mcp",
   "version": "1.0.0",
-  "description": "MCP server that transforms flat UIs into premium, animated interfaces",
+  "mcpName": "io.github.prembobby39-gif/enchant-mcp",
+  "description": "Enchant MCP — Transforms flat, AI-generated UIs into premium animated interfaces. Context-aware animation enhancement with 16 curated patterns.",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
@@ -11,8 +12,51 @@
     "build": "tsc && chmod +x dist/index.js",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
   },
+  "files": [
+    "dist/**/*",
+    "!dist/__tests__/**",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "claude",
+    "anthropic",
+    "ui-animation",
+    "frontend",
+    "animation",
+    "framer-motion",
+    "gsap",
+    "scroll-animation",
+    "hover-effects",
+    "3d-effects",
+    "parallax",
+    "aurora",
+    "particles",
+    "text-animation",
+    "micro-interactions",
+    "ui-enhancement",
+    "premium-ui",
+    "react",
+    "nextjs",
+    "tailwindcss",
+    "model-context-protocol"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prembobby39-gif/enchant-mcp.git"
+  },
+  "homepage": "https://github.com/prembobby39-gif/enchant-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/prembobby39-gif/enchant-mcp/issues"
+  },
+  "author": "Prem",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.28.0",
     "puppeteer-core": "^24.0.0",
